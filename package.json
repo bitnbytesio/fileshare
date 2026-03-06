@@ -1,0 +1,23 @@
+{
+  "name": "fileshare",
+  "version": "1.0.0",
+  "description": "Zero-dependency local network file sharing tool built with Node.js",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=14"
+  },
+  "author": {
+    "name": "Harcharan Singh",
+    "email": "bitnbytesio@gmail.com",
+    "url": "https://bitnbytes.io"
+  },
+  "license": "MIT",
+  "homepage": "https://github.com/bitnbytesio/fileshare",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/bitnbytesio/fileshare.git"
+  }
+}
